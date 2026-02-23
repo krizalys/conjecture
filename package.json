@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@types/node": "6.0.45",
-    "ajv": "4.8.2"
+    "ajv": "6.14.0"
   },
   "devDependencies": {
     "@types/chai": "3.4.33",
